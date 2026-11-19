@@ -90,7 +90,9 @@
     { "url": "https://i.imgur.com/QJGSbCB.png", "chunk": [1752, 789], "coords": [641, 48], "name": "luke77_7 #70", "loc": "?lat=38.12245756360498&lng=128.08731445312497&zoom=15.039130959141795" },
     { "url": "https://i.imgur.com/1vfUw50.png", "chunk": [757, 1158], "coords": [157, 704], "name": "luke77_7 #71", "loc": "?lat=-23.036305148079236&lng=-46.90327148437501&zoom=15.398135666086267" },
     { "url": "https://i.imgur.com/1vfUw50.png", "chunk": [1817, 802], "coords": [929, 354], "name": "luke77_7 #72", "loc": "?lat=36.26107091445657&lng=139.56055664062495&zoom=15.522938411627923" },
-    { "url": "https://i.imgur.com/1vfUw50.png", "chunk": [1819, 811], "coords": [491, 387], "name": "luke77_7 #73", "loc": "?lat=34.97045602457756&lng=139.83512695312498&zoom=15.478672942592736" }
+    { "url": "https://i.imgur.com/1vfUw50.png", "chunk": [1819, 811], "coords": [491, 387], "name": "luke77_7 #73", "loc": "?lat=34.97045602457756&lng=139.83512695312498&zoom=15.478672942592736" },
+    { "url": "https://i.imgur.com/U0a8353.png", "chunk": [1765, 786], "coords": [580, 855], "name": "luke77_7 #74", "loc": "?lat=38.42026816218494&lng=130.36051757812498&zoom=13.96909929091963" },
+    { "url": "https://i.imgur.com/U0a8353.png", "chunk": [728, 1090], "coords": [543, 663], "name": "luke77_7 #75", "loc": "?lat=-11.649051450533504&lng=-51.93096679687501&zoom=13.884208559367725" }
 
   ],
   "regions": {
