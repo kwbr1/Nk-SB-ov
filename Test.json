@@ -165,11 +165,27 @@
       "type": "location",
       "progress": "completed"
     },
+    "joanopolis": {
+      "name": "Joanópolis, BR",
+      "lat": -22.902783906183828,
+      "lng": -46.34973632812502,
+      "zoom": 15.633775510496694,
+      "type": "location",
+      "progress": "completed"
+    },
     "matogrosso": {
       "name": "Mato Grosso, BR",
       "lat": -11.66024134219131,
       "lng": -51.91374056572266,
       "zoom": 14.898127185383599,
+      "type": "location",
+      "progress": "completed"
+    },
+    "novaserrana": {
+      "name": "Nova Serrana, BR",
+      "lat": -19.84864993653806,
+      "lng": -45.20997070312501,
+      "zoom": 14.375807275226613,
       "type": "location",
       "progress": "completed"
     },
