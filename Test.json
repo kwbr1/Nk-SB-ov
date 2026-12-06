@@ -101,7 +101,8 @@
     { "url": "https://i.imgur.com/MK9bE4F.png", "chunk": [1766, 785], "coords": [183, 673], "name": "luke77_7 #81", "loc": "?lat=38.56005609661439&lng=130.480048828125&zoom=12.468451596810132" },
     { "url": "https://i.imgur.com/1vfUw50.png", "chunk": [1764, 786], "coords": [102, 396], "name": "luke77_7 #82", "loc": "?lat=38.48978326693525&lng=130.09895507812496&zoom=15.37193048021077" },
     { "url": "https://i.imgur.com/6qdcLhG.png", "chunk": [766, 1139], "coords": [785, 195], "name": "luke77_7 #83", "loc": "?lat=-19.84864993653806&lng=-45.20997070312501&zoom=14.375807275226613" },
-    { "url": "https://i.imgur.com/1vfUw50.png", "chunk": [760, 1157], "coords": [306, 879], "name": "luke77_7 #84", "loc": "?lat=-22.902783906183828&lng=-46.34973632812502&zoom=15.633775510496694" }
+    { "url": "https://i.imgur.com/1vfUw50.png", "chunk": [760, 1157], "coords": [306, 879], "name": "luke77_7 #84", "loc": "?lat=-22.902783906183828&lng=-46.34973632812502&zoom=15.633775510496694" },
+    { "url": "https://i.imgur.com/1vfUw50.png", "chunk": [753, 1168], "coords": [273, 745], "name": "luke77_7 #85", "loc": "?lat=-24.650452096373268&lng=-47.58618164062501&zoom=15.504524489125313" }
 
     
   ],
@@ -146,6 +147,14 @@
       "lat": -27.114761873267078,
       "lng": -52.615986328125004,
       "zoom": 14.898127185383599,
+      "type": "location",
+      "progress": "completed"
+    },
+    "iguape": {
+      "name": "Iguape, BR",
+      "lat": -24.650452096373268,
+      "lng": -47.58618164062501,
+      "zoom": 15.504524489125313,
       "type": "location",
       "progress": "completed"
     },
