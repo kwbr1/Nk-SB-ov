@@ -102,7 +102,8 @@
     { "url": "https://i.imgur.com/1vfUw50.png", "chunk": [1764, 786], "coords": [102, 396], "name": "luke77_7 #82", "loc": "?lat=38.48978326693525&lng=130.09895507812496&zoom=15.37193048021077" },
     { "url": "https://i.imgur.com/6qdcLhG.png", "chunk": [766, 1139], "coords": [785, 195], "name": "luke77_7 #83", "loc": "?lat=-19.84864993653806&lng=-45.20997070312501&zoom=14.375807275226613" },
     { "url": "https://i.imgur.com/1vfUw50.png", "chunk": [760, 1157], "coords": [306, 879], "name": "luke77_7 #84", "loc": "?lat=-22.902783906183828&lng=-46.34973632812502&zoom=15.633775510496694" },
-    { "url": "https://i.imgur.com/1vfUw50.png", "chunk": [753, 1168], "coords": [273, 745], "name": "luke77_7 #85", "loc": "?lat=-24.650452096373268&lng=-47.58618164062501&zoom=15.504524489125313" }
+    { "url": "https://i.imgur.com/1vfUw50.png", "chunk": [753, 1168], "coords": [273, 745], "name": "luke77_7 #85", "loc": "?lat=-24.650452096373268&lng=-47.58618164062501&zoom=15.504524489125313" },
+    { "url": "https://i.imgur.com/ESyowp7.png", "chunk": [981, 782], "coords": [881, 696], "name": "luke77_7 #86", "loc": "?lat=38.98913176569546&lng=-7.396083984375002&zoom=13.869549616775389" }
 
     
   ],
@@ -557,6 +558,14 @@
       "lat": 38.70999805691009,
       "lng": -9.112763671875015,
       "zoom": 15.240816491191737,
+      "type": "location",
+      "progress": "completed"
+    },
+    "monforte": {
+      "name": "Monforte, PT",
+      "lat": 37.49766370322055,
+      "lng": 127.01592740302732,
+      "zoom": 13.60251327280089,
       "type": "location",
       "progress": "completed"
     },
